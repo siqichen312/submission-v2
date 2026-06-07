@@ -1,0 +1,1 @@
+{"encoder": "sentence-transformers/all-mpnet-base-v2", "emb_dim": 768, "item_text_template": "Benchmark: {b}\\nCondition: {c}\\nItem: {content}", "feature_order": ["subject_emb", "item_emb", "prior_logit"], "hidden": 256, "dropout": 0.1, "clip": [0.02, 0.98], "balanced": true, "mode": "ncf+prior"}
